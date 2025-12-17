@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f7f7f7;
+      font-family: sans-serif;
+      text-align: center;
+    }
+    .box {
+      padding: 30px;
+      max-width: 400px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 18px;
+      font-size: 16px;
+      border: none;
+      background: black;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box" id="step1">
+    <p>একটা ছোট জিনিস আছে।</p>
+    <button onclick="reveal()">খুলুন</button>
+  </div>
+
+  <div class="box" id="step2" style="display:none;">
+    <p>
+      আজকের দিনটা শুধু তোমার।<br>
+      বেশি কিছু বলার দরকার নেই।
+    </p>
+  </div>
+
+  <script>
+    function reveal() {
+      document.getElementById("step1").style.display = "none";
+      document.getElementById("step2").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
